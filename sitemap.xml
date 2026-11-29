@@ -776,12 +776,14 @@
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_emigrant-vs-mottled_emigrant/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_emigrant-vs-pioneer/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_emigrant-vs-yellow_orange_tip/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_five_ring-vs-common_four_ring/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_four_ring-vs-double_banded_judy/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_gem-vs-dark_cerulean/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_gem-vs-large_oakblue/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_gem-vs-silverstreak_blue/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_grass_yellow-vs-common_mormon/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_grass_yellow-vs-indian_cabbage_white/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_grass_yellow-vs-three_spot_grass_yellow/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_greenshank-vs-common_redshank/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_greenshank-vs-green_sandpiper/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_greenshank-vs-marsh_sandpiper/</loc></url>
@@ -2188,6 +2190,7 @@
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/tropical_fire_ant-vs-weaver_ant/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/tropical_milkweed-vs-utran/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/tropical_milkweed-vs-white_aak/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/tropical_tiger_moth-vs-yellow_veined_asota/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/two_coloured_tiger_beetle-vs-yellow_spotted_tiger_beetle/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/field_cricket-vs-house_cricket/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/field_cricket-vs-mole_cricket/</loc></url>
@@ -3582,6 +3585,18 @@
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/greenish_silk_moth/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/large_candy_striped_hawkmoth/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/grey_count/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/common_five_ring/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/three_spot_grass_yellow/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/angled_sunbeam/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/wave_lined_eupterote/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/yellow_veined_asota/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/crimson_banded_eumelea/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/orange_patched_thyrassia/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/gold_suffused_oraesia/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/banded_pearl/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/three_coloured_pyralid/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/hydrilla_leafcutter_moth/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/spotted_episparis/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/indian_flying_fox/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/mongoose/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/species/jungle_cat/</loc></url>
