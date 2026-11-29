@@ -267,6 +267,7 @@
     var d = pics[day % pics.length];
     card.setAttribute('href', 'species/' + d.s + '/');
     card.querySelector('img').src = d.t.replace('_t.', '.');
+    card.querySelector('img').style.objectPosition = d.p || '';
     card.querySelector('img').alt = d.e;
     card.querySelector('.n-hi').textContent = (d.h || '').split('/')[0].trim();
     card.querySelector('.n-en').textContent = d.e;
@@ -359,6 +360,7 @@
   function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function pic(it) { return root + it.t; }
+  function pos(it) { return it.p ? ' style="object-position:' + esc(it.p) + '"' : ''; }
   function showBest() {
     var b = null; try { b = localStorage.getItem('deck:' + slug); } catch (e) {}
     best.textContent = b ? 'Best: ' + b + ' / 10 · सबसे अच्छा' : '';
@@ -368,7 +370,7 @@
     function draw() {
       var it = order[i];
       stage.innerHTML = '<div class="flash">' +
-        '<img class="pic" src="' + esc(pic(it)) + '" alt="" title="Tap to reveal">' +
+        '<img class="pic" src="' + esc(pic(it)) + '" alt="" title="Tap to reveal"' + pos(it) + '>' +
         '<div class="ans">' + (open ? '<span class="n-hi">' + esc(it.h) + '</span><span class="n-en">' + esc(it.e) + '</span><span class="n-sci">' + esc(it.n) + '</span>' +
           '<a href="' + root + 'species/' + it.s + '/">Read the profile →</a>' : '<span class="n-en">Tap the photograph · तस्वीर पर टैप करें</span>') + '</div>' +
         '<div class="ctl"><button type="button" class="dbtn" data-go="-1">← Back</button><button type="button" class="dbtn" data-go="flip">' + (open ? 'Hide' : 'Show the name · नाम दिखाएँ') + '</button><button type="button" class="dbtn" data-go="1">Next →</button></div>' +
@@ -403,7 +405,7 @@
       var it = qs[i];
       var others = shuffle(deck.filter(function (x) { return x.s !== it.s; })).slice(0, 3);
       var opts = shuffle(others.concat([it]));
-      stage.innerHTML = '<div class="flash quiz"><img class="pic" src="' + esc(pic(it)) + '" alt="">' +
+      stage.innerHTML = '<div class="flash quiz"><img class="pic" src="' + esc(pic(it)) + '" alt=""' + pos(it) + '>' +
         '<div class="opts">' + opts.map(function (o) { return '<button type="button" class="opt" data-s="' + esc(o.s) + '"><span class="n-hi">' + esc(o.h) + '</span><span class="n-en">' + esc(o.e) + '</span></button>'; }).join('') + '</div>' +
         '<p class="verdict" id="verdict"></p><p class="prog">' + (i + 1) + ' / ' + qs.length + ' · ' + score + ' right</p></div>';
       var btns = stage.querySelectorAll('.opt'), done = false;
@@ -446,7 +448,7 @@
     return true;
   }
   function card(it) {
-    return '<a class="card" href="' + root + 'species/' + it.s + '/"><span class="ph">' + (it.t ? '<img loading="lazy" src="' + root + esc(it.t) + '" alt="" width="380" height="260">' : '<span class="noimg"></span>') + '</span>' +
+    return '<a class="card" href="' + root + 'species/' + it.s + '/"><span class="ph">' + (it.t ? '<img loading="lazy" src="' + root + esc(it.t) + '" alt="" width="380" height="260"' + (it.p ? ' style="object-position:' + esc(it.p) + '"' : '') + '>' : '<span class="noimg"></span>') + '</span>' +
       '<span class="meta"><span class="n-hi">' + esc(it.h) + '</span><span class="n-en">' + esc(it.e) + '</span><span class="n-sci">' + esc(it.n) + '</span></span></a>';
   }
   function draw() {
