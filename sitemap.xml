@@ -764,6 +764,7 @@
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_cuckoo-vs-lesser_coucal/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_cuckoo-vs-shikra/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/duckweed-vs-greater_duckweed/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/duckweed-vs-water_hyacinth/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/duckweed-vs-water_lettuce/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/duckweed-vs-spirogyra/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/common_emerald_dove-vs-red_collared_dove/</loc></url>
@@ -1113,7 +1114,6 @@
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/eight_spotted_tiger_beetle-vs-yellow_spotted_tiger_beetle/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/elephant_apple-vs-jamun/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/elephant_apple-vs-semal/</loc></url>
-  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/elephant_creeper-vs-utran/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/elephants_foot-vs-kukronda/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/elephants_foot-vs-sahadevi/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/glassy_perchlet-vs-indian_glassy_fish/</loc></url>
@@ -1208,7 +1208,6 @@
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/freshwater_garfish-vs-squarehead_catfish/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/freshwater_garfish-vs-spiny_eel/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/freshwater_grass_shrimp-vs-river_prawn/</loc></url>
-  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/freshwater_mussel-vs-freshwater_pond_snail/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/freshwater_pond_snail-vs-ramshorn_snail/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/freshwater_pond_snail-vs-red_rimmed_melania/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/fulvous_forest_skimmer-vs-pied_paddy_skimmer/</loc></url>
@@ -1428,7 +1427,6 @@
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/griffon_vulture-vs-white_rumped_vulture/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/ground_skimmer-vs-scarlet_skimmer/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/ground_skimmer-vs-slender_skimmer/</loc></url>
-  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/groundnut-vs-suran/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/groundnut-vs-sesame/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/gull_billed_tern-vs-river_tern/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/gull_billed_tern-vs-whiskered_tern/</loc></url>
@@ -1528,6 +1526,7 @@
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/indian_cabbage_white-vs-psyche/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/indian_catmint-vs-vilayati_tulsi/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/cattle_leech-vs-finger_gilled_pond_worm/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/cattle_leech-vs-earthworm/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/indian_chat-vs-pied_bushchat/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/indian_cobra-vs-indian_rat_snake/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/indian_cobra-vs-monocled_cobra/</loc></url>
@@ -2013,6 +2012,7 @@
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/pygmy_dartlet-vs-senegal_golden_dartlet/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/pygmy_dartlet-vs-white_dartlet/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/quaker-vs-tiny_grass_blue/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/railway_creeper-vs-tigers_foot_morning_glory/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/rain_tree-vs-siris/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/rainbow_water_snake-vs-siebolds_water_snake/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/ramshorn_snail-vs-red_rimmed_melania/</loc></url>
@@ -2137,6 +2137,7 @@
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/spences_dartlet-vs-three_lined_dart/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/spences_dartlet-vs-yellow_bush_dart/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/spiny_orb_weaver-vs-yellow_sac_spider/</loc></url>
+  <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/freshwater_crab-vs-freshwater_grass_shrimp/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/freshwater_crab-vs-river_prawn/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/freshwater_crab-vs-freshwater_crab_paratelphusa/</loc></url>
   <url><loc>https://sgmaurya.github.io/awadh-biodiversity-atlas-site/apart/splitgill_mushroom-vs-turkey_tail/</loc></url>
